@@ -26,3 +26,4 @@ C:\Users\ASUS\Desktop\Capacitacion_Angular\expenses-api\obj\Debug\net10.0\refint
 C:\Users\ASUS\Desktop\Capacitacion_Angular\expenses-api\obj\Debug\net10.0\expenses-api.pdb
 C:\Users\ASUS\Desktop\Capacitacion_Angular\expenses-api\obj\Debug\net10.0\expenses-api.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\Capacitacion_Angular\expenses-api\obj\Debug\net10.0\ref\expenses-api.dll
+C:\Users\ASUS\Desktop\Capacitacion_Angular\expenses-api\obj\Debug\net10.0\expenses-api.sourcelink.json
