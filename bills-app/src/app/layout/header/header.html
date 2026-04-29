@@ -1,0 +1,26 @@
+<header class="header">
+    <div class="logo">
+        <span class="logo-icon" aria-hidden="true">💵</span>
+        <span class="icon">Bills App</span>
+        <h1>Mis gastos</h1>
+    </div>
+
+    <div class="header-right">
+        <nav class="nav">
+            <a href="#">Home</a>
+            <span class="divider">|</span>
+            <a href="#">About</a>
+            <span class="divider">|</span>
+            <a href="#">Contact</a>
+        </nav>
+
+        @if (authService.isAuthenticated()) {
+            <div class="user-section">
+                <span class="username">{{ authService.currentUser() }}</span>
+                <button class="btn-logout" (click)="authService.logout()">
+                    🚪 Cerrar sesión
+                </button>
+            </div>
+        }
+    </div>
+</header>

@@ -1,0 +1,118 @@
+.expense-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #111827;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color: #7c3aed;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.price-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #d1d5db;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.price-wrapper:focus-within {
+  border-color: #7c3aed;
+}
+
+.price-prefix {
+  padding: 0 12px;
+  font-size: 1rem;
+  color: #6b7280;
+  background: #f9fafb;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  border-right: 1.5px solid #d1d5db;
+}
+
+.price-wrapper input {
+  border: none;
+  border-radius: 0;
+  flex: 1;
+}
+
+.price-wrapper input:focus {
+  border-color: transparent;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.primary-button {
+  background: #7c3aed;
+  color: white;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.secondary-button {
+  background: transparent;
+  color: #374151;
+  border: 1.5px solid #d1d5db;
+}
+
+.secondary-button:hover {
+  background: #f3f4f6;
+}
+
+.primary-button:disabled {
+  background: #c4b5fd;
+  cursor: not-allowed;
+}

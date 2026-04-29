@@ -1,0 +1,128 @@
+.expense-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 18px 50px rgba(12, 35, 77, 0.12);
+}
+
+.expense-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.expense-header h2 {
+  margin: 0;
+  color: #0b1a37;
+  font-size: 2rem;
+}
+
+.expense-subtitle {
+  margin: 8px 0 0;
+  color: #4e5d78;
+  font-size: 0.95rem;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #5b5cff, #7e4dff);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.primary-button:hover {
+  opacity: 0.95;
+}
+
+.table-card {
+  background: #f8fbff;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 14px;
+}
+
+.expense-table th,
+.expense-table td {
+  text-align: left;
+  padding: 14px 18px;
+  color: #27304d;
+}
+
+.expense-table thead th {
+  color: #5f6c8d;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.expense-table tbody tr {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 16px rgba(32, 52, 103, 0.05);
+}
+
+.expense-table tbody tr td {
+  border: none;
+  vertical-align: middle;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-button {
+  color: #3554e3;
+  border: 1px solid #dde4ff;
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.action-button.delete {
+  color: #e03e3e;
+  border-color: #ffe3e3;
+}
+
+.action-button:hover {
+  background: #f4f7ff;
+}
+
+@media (max-width: 900px) {
+  .expense-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .primary-button {
+    width: 100%;
+    text-align: center;
+  }
+}

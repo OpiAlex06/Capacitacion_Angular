@@ -1,0 +1,51 @@
+<div class="dashboard">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-text">
+      <span class="hero-greeting">¡Hola, {{ authService.currentUser() }}! 👋</span>
+      <h1 class="hero-title">Bienvenido a <span class="highlight">Bills App</span></h1>
+      <p class="hero-sub">Controla tus finanzas de forma simple y rápida.</p>
+    </div>
+    <div class="hero-illustration">💰</div>
+  </div>
+
+  <!-- Stats row -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <span class="stat-icon">📊</span>
+      <div class="stat-info">
+        <span class="stat-label">Módulos activos</span>
+        <span class="stat-value">1</span>
+      </div>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon">🔐</span>
+      <div class="stat-info">
+        <span class="stat-label">Sesión iniciada como</span>
+        <span class="stat-value">{{ authService.currentUser() }}</span>
+      </div>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon">🗓️</span>
+      <div class="stat-info">
+        <span class="stat-label">Año fiscal</span>
+        <span class="stat-value">2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sección de accesos rápidos -->
+  <h2 class="section-title">Accesos rápidos</h2>
+  <div class="quick-access">
+    <a routerLink="/gastos" class="qa-card">
+      <div class="qa-icon-wrap">💸</div>
+      <div class="qa-body">
+        <h3>Mis Gastos</h3>
+        <p>Registra, edita y consulta todos tus gastos.</p>
+      </div>
+      <span class="qa-arrow">→</span>
+    </a>
+  </div>
+
+</div>

@@ -1,0 +1,48 @@
+<div class="expense-container">
+  <div class="expense-header">
+    <div>
+      <h2>Lista de Gastos</h2>
+      <p class="expense-subtitle">Administra y revisa tus gastos recientes.</p>
+    </div>
+    <button type="button" class="primary-button" (click)="onCreate()">+ Nuevo Gasto</button>
+  </div>
+
+  <div class="total-card">
+    <span>Total: $ {{ total | async | number: '1.2-2' }}</span>
+  </div>
+
+  @if (showForm() && selectedExpense()) {
+    <app-expense-edit [expense]="selectedExpense()" (close)="onFormClose()"></app-expense-edit>
+  }
+  @if (showForm() && !selectedExpense()) {
+    <app-expense-add (close)="onFormClose()"></app-expense-add>
+  }
+
+  <div class="table-card">
+    <table class="expense-table">
+      <thead>
+        <tr>
+          <th>Descripción</th>
+          <th>Monto</th>
+          <th>Fecha</th>
+          <th>Categoría</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (expense of (expensesList | async) ?? []; track expense.id) {
+          <tr>
+            <td>{{ expense.description }}</td>
+            <td>$ {{ expense.price | number: '1.2-2' }}</td>
+            <td>{{ expense.date }}</td>
+            <td><span class="badge">{{ expense.category }}</span></td>
+            <td class="actions">
+              <button type="button" class="action-button" (click)="onEdit(expense)">Editar</button>
+              <button type="button" class="action-button delete" (click)="onDelete(expense.id)">Eliminar</button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

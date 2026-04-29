@@ -1,0 +1,40 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()" class="expense-form">
+  <div class="form-field">
+    <label for="category">Categoría</label>
+    <select id="category" formControlName="category">
+      <option value="" disabled>Selecciona una categoría</option>
+      <option value="comida">🍔 Comida</option>
+      <option value="deporte">🏃 Deporte</option>
+      <option value="salud">🏥 Salud</option>
+      <option value="hogar">🏠 Hogar</option>
+      <option value="transporte">🚗 Transporte</option>
+      <option value="entretenimiento">🎬 Entretenimiento</option>
+      <option value="otros">📦 Otros</option>
+    </select>
+  </div>
+
+  <div class="form-field">
+    <label for="description">Descripcion</label>
+    <textarea id="description" formControlName="description" rows="3" placeholder="Describe el gasto..."></textarea>
+  </div>
+
+  <div class="form-field">
+    <label for="date">Fecha de creacion</label>
+    <input id="date" type="date" formControlName="date" />
+  </div>
+
+  <div class="form-field">
+    <label for="price">Costo</label>
+    <div class="price-wrapper">
+      <span class="price-prefix">$</span>
+      <input id="price" type="number" formControlName="price" placeholder="0" />
+    </div>
+  </div>
+
+  <div class="form-actions">
+    <button type="button" class="secondary-button" (click)="onCancel()">Cancelar</button>
+    <button type="submit" class="primary-button" [disabled]="form.invalid">
+      {{ expense() ? 'Guardar cambios' : 'Agregar gasto' }}
+    </button>
+  </div>
+</form>

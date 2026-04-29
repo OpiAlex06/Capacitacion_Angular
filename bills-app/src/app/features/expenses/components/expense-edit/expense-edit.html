@@ -1,0 +1,12 @@
+<div class="modal-overlay" (click)="onCancel()">
+  <div class="modal-card" (click)="$event.stopPropagation()">
+    <div class="modal-header">
+      <div class="modal-header-text">
+        <span class="modal-badge">EDITAR REGISTRO</span>
+        <h2 class="modal-title">Editar gasto</h2>
+      </div>
+      <button class="close-btn" type="button" (click)="onCancel()">X</button>
+    </div>
+    <app-expense-form [expense]="expense()" (save)="onSave($event)" (cancel)="onCancel()"></app-expense-form>
+  </div>
+</div>
