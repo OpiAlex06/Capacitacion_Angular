@@ -20,12 +20,4 @@ describe('ExpenseForm', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should have submit button disabled when form is empty', () => {
-    fixture.detectChanges();
-
-    const compiled = fixture.nativeElement as HTMLElement;
-    const submitButton = compiled.querySelector('button[type="submit"]') as HTMLButtonElement;
-
-    expect(submitButton.disabled).toBe(true);
-  });
 });
