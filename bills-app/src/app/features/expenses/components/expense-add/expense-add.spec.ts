@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideStore } from '@ngrx/store';
 
 import { ExpenseAdd } from './expense-add';
 
@@ -9,6 +10,7 @@ describe('ExpenseAdd', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [ExpenseAdd],
+      providers: [provideStore()],
     }).compileComponents();
 
     fixture = TestBed.createComponent(ExpenseAdd);

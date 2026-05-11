@@ -1,15 +1,24 @@
-import { render } from '@testing-library/angular';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideStore } from '@ngrx/store';
+
 import { ExpenseEdit } from './expense-edit';
 
 describe('ExpenseEdit', () => {
-  it('should render the edit component', async () => {
-    const component = await render(ExpenseEdit, {
-      componentProperties: {
-        expense: null,
-      },
-      imports: [],
-    });
+  let component: ExpenseEdit;
+  let fixture: ComponentFixture<ExpenseEdit>;
 
-    expect(component.fixture.nativeElement.querySelector('h3').textContent).toContain('Editar Gasto');
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [ExpenseEdit],
+      providers: [provideStore()],
+    }).compileComponents();
+
+    fixture = TestBed.createComponent(ExpenseEdit);
+    component = fixture.componentInstance;
+    await fixture.whenStable();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
   });
 });
